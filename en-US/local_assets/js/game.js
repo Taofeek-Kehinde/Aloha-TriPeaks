@@ -1,0 +1,1 @@
+var _gameDisplayName="Aloha TriPeaks";var _domain="acer";try{var _gameDescription="All aboard for a balloon trip over Hawaii in Aloha TriPeaks solitaire!"}catch(e){var _gameDescription=""};
